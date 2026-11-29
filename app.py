@@ -162,6 +162,5 @@ with gr.Blocks(title="Détection de pneumonie", theme=THEME, css=CSS) as demo:
 
     btn.click(analyze, [inp, thr], [out_html, out_cam])
     clear.click(reset, None, [inp, thr, out_html, out_cam])
-
 if __name__ == "__main__":
     demo.launch(server_name="0.0.0.0", server_port=7860)
