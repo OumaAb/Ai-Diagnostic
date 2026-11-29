@@ -1,0 +1,11 @@
+.git/
+.github/
+.venv/
+__pycache__/
+notebooks/
+tests/
+data/
+*.png
+*.csv
+.env
+*.pem
