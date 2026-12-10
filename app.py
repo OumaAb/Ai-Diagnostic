@@ -8,7 +8,7 @@ from gradcam_utils import gradcam_overlay, looks_like_xray
 BASE = Path(__file__).parent
 model, cfg = load_model(BASE / "best_model.pt", BASE / "config.json")
 THRESHOLD = 0.55   # choisi sur la validation (partie 3)
-IMG_H = "44vh"     # hauteur des deux images : "40vh" si ça déborde, "48vh" si tu as de la place
+IMG_H = "44vh"     # hauteur des deux images : "40vh" si ça déborde
 
 
 def fr(x, digits=1):
